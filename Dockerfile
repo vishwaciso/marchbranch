@@ -1,0 +1,9 @@
+FROM ubuntu:latest
+ADD
+COPY
+ENTRYPOINT
+RUN
+CMD
+VOLUME
+USER
+
